@@ -1,0 +1,13 @@
+_format_version: "3.0"
+
+services:
+  - name: order-service
+    url: http://order-service:8000
+    routes:
+      - name: orders-route
+        paths:
+          - /api/v1/orders
+        strip_path: false
+        methods:
+          - GET
+          - POST
